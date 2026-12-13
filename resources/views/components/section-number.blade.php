@@ -1,0 +1,2 @@
+@props(['number'])
+<span class="mr-2 inline-flex min-w-8 items-center justify-center rounded-full border border-current px-1.5 py-1 align-middle [font-family:var(--inter-bold)] text-xs leading-none font-bold tracking-normal tabular-nums"><span class="sr-only">Bagian </span>{{ str_pad($number, 2, '0', STR_PAD_LEFT) }}</span>
